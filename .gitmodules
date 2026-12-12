@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "ftfy"]
 	path = ftfy
-	url = https://github.com/epabarker/r-ftfy
+	url = https://github.com/cran/ftfy
